@@ -17,3 +17,8 @@ gcc -Wall -Wextra -pedantic -o copy_file copy_file.c
     cd lab-03
     gcc -Wall -Wextra -pedantic -o process_demo process_demo.c && ./process_demo
     gcc -Wall -Wextra -pedantic -o worker_children worker_children.c && ./worker_children
+## Лабораторна робота №4. Потоки POSIX Threads
+
+    cd lab-04
+    gcc -Wall -Wextra -pedantic -pthread -o threads_demo threads_demo.c && ./threads_demo
+    gcc -Wall -Wextra -pedantic -pthread -o sum_array sum_array.c && ./sum_array
