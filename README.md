@@ -27,3 +27,10 @@ gcc -Wall -Wextra -pedantic -o copy_file copy_file.c
 
     cd lab-05
     gcc -Wall -Wextra -pedantic -o scheduler_sim scheduler_sim.c && ./scheduler_sim
+
+## Лабораторна робота №6. Синхронізація потоків м'ютексами та семафорами
+
+    cd lab-06
+    gcc -Wall -Wextra -pedantic -pthread -o race_demo race_demo.c && ./race_demo
+    gcc -Wall -Wextra -pedantic -pthread -o race_fixed race_fixed.c && ./race_fixed
+    gcc -Wall -Wextra -pedantic -pthread -o semaphore_demo semaphore_demo.c && ./semaphore_demo
