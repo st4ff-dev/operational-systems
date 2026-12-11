@@ -22,3 +22,8 @@ gcc -Wall -Wextra -pedantic -o copy_file copy_file.c
     cd lab-04
     gcc -Wall -Wextra -pedantic -pthread -o threads_demo threads_demo.c && ./threads_demo
     gcc -Wall -Wextra -pedantic -pthread -o sum_array sum_array.c && ./sum_array
+
+## Лабораторна робота №5. Моделювання алгоритмів планування процесора
+
+    cd lab-05
+    gcc -Wall -Wextra -pedantic -o scheduler_sim scheduler_sim.c && ./scheduler_sim
